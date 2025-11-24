@@ -11,6 +11,7 @@ namespace SmartHomeController
         // Private fields
         private int volume;
         private bool isPlaying;
+// I love skog 
 
         // Public properties
         public int Volume
